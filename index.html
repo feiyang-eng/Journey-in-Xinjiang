@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Xinjiang Journey | 我的新疆之旅</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+
+<body>
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <nav>
+      <div class="logo">Xinjiang Journey</div>
+      <div class="nav-links">
+        <a href="#route">Route</a>
+        <a href="#stories">Stories</a>
+        <a href="#gallery">Gallery</a>
+      </div>
+    </nav>
+
+    <section class="hero-content">
+      <p class="eyebrow">A Digital Travel Journal</p>
+      <h1>沿着雪山、湖泊与边境公路<br />重新看见新疆</h1>
+      <p class="subtitle">
+        一段从喀什出发，穿越帕米尔高原、白沙湖、喀拉库勒湖、盘龙古道与西极村的南疆旅行记录。
+      </p>
+      <a class="button" href="#route">Explore the Route</a>
+    </section>
+  </header>
+
+  <main>
+    <section id="route" class="section">
+      <div class="section-title">
+        <p class="eyebrow">Interactive Map</p>
+        <h2>路线图</h2>
+        <p>点击地图上的地点，查看照片和旅行记忆。</p>
+      </div>
+      <div id="map"></div>
+    </section>
+
+    <section id="stories" class="section split">
+      <div>
+        <p class="eyebrow">Storytelling</p>
+        <h2>从喀什到帕米尔</h2>
+      </div>
+      <div class="story-text">
+        <p>
+          这是一段从城市走向高原、从街巷走向雪山的旅行。喀什、白沙湖、喀拉库勒湖、塔县、盘龙古道、西极村，每一站都像是在打开新疆不同的尺度。
+        </p>
+        <p>
+          这个网站记录的不只是景点，而是路上的风、光、山、湖与人。
+        </p>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="section-title">
+        <p class="eyebrow">Photo Gallery</p>
+        <h2>照片墙</h2>
+        <p>之后可以把 assets 文件夹里的图片替换成你的真实旅行照片。</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="photo-card"><div class="placeholder">喀什</div><p>城市、街巷与旅程起点</p></div>
+        <div class="photo-card"><div class="placeholder">白沙湖</div><p>碧水、白沙与雪山</p></div>
+        <div class="photo-card"><div class="placeholder">盘龙古道</div><p>今日走过所有弯路</p></div>
+        <div class="photo-card"><div class="placeholder">西极村</div><p>中国西端的边境记忆</p></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <button id="closeModal" class="close">×</button>
+
+      <div class="modal-gallery">
+        <button id="prevPhoto" class="photo-nav">‹</button>
+        <img id="modalPhoto" src="" alt="" />
+        <button id="nextPhoto" class="photo-nav">›</button>
+      </div>
+
+      <p id="photoCounter"></p>
+      <p id="modalTag" class="eyebrow"></p>
+      <h2 id="modalTitle"></h2>
+      <p id="modalText"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>Made for Feiyang's Xinjiang Journey</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
